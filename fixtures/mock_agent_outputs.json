@@ -1,0 +1,22 @@
+{
+  "identify_target_protein": "BRCA1",
+  "search_related_papers": [
+    {
+      "title": "BRCA1 and DNA Repair",
+      "authors": ["Smith J", "Doe A"],
+      "year": 2018,
+      "abstract": "This paper discusses the role of BRCA1 in DNA repair pathways..."
+    },
+    {
+      "title": "Mutations in BRCA1 and Cancer Risk",
+      "authors": ["Jones P", "Brown L"],
+      "year": 2020,
+      "abstract": "Investigating the impact of various BRCA1 mutations on breast cancer susceptibility."
+    }
+  ],
+  "extract_key_findings": {
+    "BRCA1 and DNA Repair": ["BRCA1 crucial for homologous recombination", "Interacts with RAD51"],
+    "Mutations in BRCA1 and Cancer Risk": ["Common mutations: 185delAG, 5382insC", "Increases breast/ovarian cancer risk"]
+  },
+  "synthesize_summary": "BRCA1 is a key protein in DNA repair, particularly homologous recombination, and its mutations (e.g., 185delAG, 5382insC) are strongly associated with increased risk of breast and ovarian cancers. It interacts with proteins like RAD51."
+}
